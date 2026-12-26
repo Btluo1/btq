@@ -1,0 +1,13 @@
+{
+  "name": "btq-open-utils",
+  "version": "1.0.0",
+  "description": "Selected foundational utility modules from BTQ: sliding-window rate limiter and public RSS aggregation utilities.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "license": "MIT"
+}
